@@ -25,4 +25,4 @@ Riders and their families, van drivers and the operators who approve them.
 | Documents | Driver document screen with expiry status |
 | Trip | Trip completed screen |
 
-The images are app screens filled with demo data. Map data is from OpenStreetMap contributors.
+The images are app screens filled with sample data. Map data is from OpenStreetMap contributors.

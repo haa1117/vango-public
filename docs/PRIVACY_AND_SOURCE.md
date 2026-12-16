@@ -8,7 +8,7 @@ A portfolio showcase that describes the work on Vango: Verified Van Transport. I
 
 - Written descriptions of the product and the design decisions
 - Original diagrams created for this showcase
-- App screens with demo data
+- App screens with sample data
 
 ## What is intentionally not published
 

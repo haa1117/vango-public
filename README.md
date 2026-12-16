@@ -15,7 +15,7 @@ Flutter · Dart · Firebase
 <img src="assets/screenshots/vango-fare.webp" width="230" alt="Seat booking screen with fare negotiation" />
 &nbsp;&nbsp;&nbsp;
 <img src="assets/screenshots/vango-pickup.webp" width="230" alt="Pickup selection screen with a map" />
-<br/><sub>App screens with demo data.</sub>
+<br/><sub>App screens with sample data.</sub>
 
 </div>
 
@@ -36,7 +36,7 @@ Flutter · Dart · Firebase
 
 ## Project Showcase
 
-The images are app screens filled with demo data. Map data is from OpenStreetMap contributors.
+The images are app screens filled with sample data. Map data is from OpenStreetMap contributors.
 
 <table>
   <tr>
